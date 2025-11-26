@@ -1,5 +1,6 @@
 function logEvent(message, level = "info") {
-    console.log(⁠ EVENT: ${message} ⁠);
+    console.log(`[${new Date().toISOString()}] EVENT: ${message}`);
+
 }
 
 module.exports = { logEvent };
